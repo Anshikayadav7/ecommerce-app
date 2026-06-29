@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopEasy - Your Cart</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">Shop<span>Easy</span></a>
+      <a href="index.html" class="back-link">&larr; Continue Shopping</a>
+      <span class="cart-link">🛒 Cart <span id="cartCount" class="cart-count">0</span></span>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title">Your Cart</h1>
+
+    <div id="emptyCartMsg" class="empty-cart" style="display:none;">
+      Your cart is empty. <a href="index.html">Go shopping &rarr;</a>
+    </div>
+
+    <div class="cart-layout">
+      <div id="cartItems" class="cart-items"></div>
+
+      <aside class="bill-summary" id="billSummary">
+        <h2>Bill Summary</h2>
+        <div class="bill-row">
+          <span>Subtotal</span>
+          <span id="subtotal">$0.00</span>
+        </div>
+        <div class="bill-row">
+          <span>Tax (8%)</span>
+          <span id="tax">$0.00</span>
+        </div>
+        <div class="bill-row">
+          <span>Shipping</span>
+          <span id="shipping">$0.00</span>
+        </div>
+        <hr />
+        <div class="bill-row total-row">
+          <span>Total</span>
+          <span id="total">$0.00</span>
+        </div>
+        <button id="checkoutBtn" class="checkout-btn">Checkout</button>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 ShopEasy. Built with HTML, CSS &amp; JavaScript.</p>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/cartpage.js"></script>
+</body>
+</html>
